@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إيوان — لكل سكن عنوان</title>
+<meta name="description" content="إيوان منصة رقمية تجمع خيارات السكن والإيجار في قطاع غزة: شقق، بيوت، كرفانات وخيم، مع بحث ذكي وفلاتر وخريطة.">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إيوان · Ewan">
+<meta property="og:title" content="إيوان — لكل سكن عنوان">
+<meta property="og:description" content="منصة رقمية تجمع خيارات السكن والإيجار في قطاع غزة: شقق، بيوت، كرفانات وخيم، مع بحث ذكي وخريطة.">
+<meta property="og:image" content="https://ewan-gaza.netlify.app/assets/img/post-1.jpg">
+<meta property="og:url" content="https://ewan-gaza.netlify.app/">
+<link rel="canonical" href="https://ewan-gaza.netlify.app/">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="assets/img/icon.svg">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<script>
+(function(){var d=document.documentElement,n=navigator,t=null,l=null,lt=null;
+try{t=localStorage.getItem('ewan-theme');l=localStorage.getItem('ewan-lang');lt=localStorage.getItem('ewan-lite')}catch(e){}
+if(t!=='dark')t='light'; /* light by default for every first visit; dark only if the visitor chose it */
+d.setAttribute('data-theme',t);
+if(l==='en'){d.lang='en';d.dir='ltr'}
+if(/lite=1/.test(location.search)||lt==='1'||(lt!=='0'&&((n.hardwareConcurrency&&n.hardwareConcurrency<=4)||(n.deviceMemory&&n.deviceMemory<=4))))d.classList.add('lite');
+d.classList.add('js');})();
+</script>
+<link rel="preload" href="assets/fonts/Alexandria.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css?v=29">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">تخطَّ إلى المحتوى</a>
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="logo-mount intro-logo" data-variant="full" data-draw></div>
+</div>
+
+<!-- ================= header ================= -->
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <div class="nav">
+      <a href="#top" class="brand" aria-label="إيوان" data-i18n-aria="brandAria"><span class="logo-mount" data-variant="horizontal"></span></a>
+      <nav class="links" id="links" aria-label="القائمة الرئيسية" data-i18n-aria="navLabel">
+        <span class="ind" id="ind" aria-hidden="true"></span>
+        <a href="#why" data-i18n="nav.why">ليش إيوان</a>
+        <a href="#features" data-i18n="nav.features">المميزات</a>
+        <a href="#journey" data-i18n="nav.journey">كيف يعمل</a>
+        <a href="#types" data-i18n="nav.types">أنواع السكن</a>
+        <a href="#faq" data-i18n="nav.faq">الأسئلة</a>
+        <div class="mcta"><a class="btn btn-primary" href="#contact" data-i18n="nav.cta">تواصل معنا</a></div>
+      </nav>
+      <div class="tools">
+        <button class="tbtn lang" id="langBtn" type="button" aria-label="Switch to English" data-i18n-aria="langAria"><span data-i18n="langShort">EN</span></button>
+        <button class="tbtn" id="themeBtn" type="button" aria-label="تبديل المظهر" data-i18n-aria="themeAria">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm shine ncta" href="#contact"><span data-i18n="nav.cta">تواصل معنا</span></a>
+        <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="links" data-i18n-aria="menuAria"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= hero ================= -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><div class="hero-pattern"></div></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <a class="badge up" href="#types" style="--d:0">
+        <span class="new" data-i18n="hero.new">جديد</span>
+        <span class="rot" id="rot"><span></span></span>
+        <svg class="arr" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      </a>
+      <h1 id="heroTitle" data-words>البحث عن سكن <span class="hl">صار أسهل</span></h1>
+      <p class="lead up" style="--d:5" data-i18n="hero.lead">إيوان يجمع خيارات السكن والإيجار في قطاع غزة بمكان واحد: شقق وبيوت وكرفانات وخيم، مع بحث ذكي وفلاتر وخريطة تساعدك تلاقي السكن المناسب بسرعة.</p>
+      <div class="btns up" style="--d:6">
+        <a class="btn btn-primary btn-lg shine" href="#contact">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" class="wa"><use href="#i-wa"/></svg>
+          <span data-i18n="hero.cta1">ابدأ البحث على واتساب</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#journey"><span data-i18n="hero.cta2">كيف يعمل إيوان؟</span><svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+      </div>
+      <div class="feats">
+        <div class="feat up" style="--d:7"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><div><b data-i18n="hf1.t">بحث ذكي</b><span data-i18n="hf1.d">شقة، بيت، كرفان، خيمة</span></div></div>
+        <div class="feat up" style="--d:8"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><b data-i18n="hf2.t">على الخريطة</b><span data-i18n="hf2.d">من جباليا للمواصي</span></div></div>
+        <div class="feat up" style="--d:9"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 9.5 9.5 3 12l6.5 2.5L12 21l2.5-6.5L21 12l-6.5-2.5Z"/></svg></span><div><b data-i18n="hf3.t">نسبة توافق</b><span data-i18n="hf3.d">لكل سكن مع احتياجك</span></div></div>
+        <div class="feat up" style="--d:10"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><div><b data-i18n="hf4.t">قريباً على المتاجر</b><span data-i18n="hf4.d">App Store · Google Play</span></div></div>
+      </div>
+    </div>
+
+    <!-- live phone -->
+    <div class="device up" id="device" style="--d:3">
+      <div class="halo" aria-hidden="true"></div>
+      <div class="logo-mount dev-logo" data-variant="icon" data-draw="loop" aria-hidden="true"></div>
+      <div class="phone-wrap" id="phoneWrap">
+        <div class="phone" id="phone" role="img" aria-label="معاينة حية لتطبيق إيوان" data-i18n-aria="phoneAria">
+          <div class="island" aria-hidden="true"></div>
+          <div class="scr">
+            <!-- screens rebuilt from the EWAN Figma UI (Home · Results · Map · Add listing) -->
+            <div class="ps on" data-v="home" aria-hidden="true">
+              <div class="a-top"><div><small data-i18n="ph.hi">مرحباً بك 👋</small><b data-i18n="ph.find">ابحث عن مسكنك</b></div><span class="a-ic a-bell"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span></div>
+              <div class="a-search" id="homeSearch"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span data-i18n="ph.ph">ابحث عن شقة، كرفان، خيمة...</span><em class="a-filter"><svg viewBox="0 0 24 24"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></svg><span data-i18n="ph.filter">فلتر</span></em></div>
+              <div class="a-add" data-i18n="ph.addBtn">+ أضف سكن</div>
+              <div class="a-h"><b data-i18n="ph.types">نوع السكن</b><small data-i18n="ph.all">عرض الكل</small></div>
+              <div class="a-chips" id="homeTypes"></div>
+              <div class="a-chips a-areas" id="homeAreas"></div>
+              <div class="a-h"><b data-i18n="ph.featured">مميز</b></div>
+              <div class="a-feat" id="homeFeat"></div>
+            </div>
+            <div class="ps" data-v="results" aria-hidden="true">
+              <div class="a-top a-top-r"><span class="a-ic a-back"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span><div class="a-search a-search-sm"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span id="typed"></span><i class="caret"></i></div></div>
+              <div class="a-chips" id="resChips"></div>
+              <div class="a-h a-h-sm"><small id="resCount"></small><span class="a-mapbtn" id="mapBtn"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-i18n="ph.showMap">عرض الخريطة</span></span></div>
+              <div class="a-grid" id="resGrid"></div>
+            </div>
+            <div class="ps" data-v="map" aria-hidden="true">
+              <div class="a-map" id="mapPins"><i class="sea"></i><i class="rd r1"></i><i class="rd r2"></i><i class="rd r3"></i></div>
+              <div class="a-top a-top-map"><div class="a-search a-search-sm"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span data-i18n="ph.mapSearch">ابحث على الخريطة...</span></div></div>
+              <div class="a-chips a-chips-map" id="mapChips"></div>
+              <div class="a-sheet" id="mapSheet"><i class="grab"></i><small data-i18n="ph.tapPin">اضغط على أي علامة لعرض التفاصيل</small><div class="a-pick" id="mapPick"></div></div>
+            </div>
+            <div class="ps" data-v="add" aria-hidden="true">
+              <div class="a-top a-top-r"><span class="a-ic a-back"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span><div><small data-i18n="ph.owner">للمالكين</small><b data-i18n="ph.add">أضف سكن للإيجار</b></div></div>
+              <div class="a-steps"><i class="on"></i><i class="on"></i><i></i></div>
+              <div class="ps-form" id="addForm"></div>
+              <div class="ps-done" id="addDone"><span class="ok"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><b data-i18n="ph.live">إعلانك صار ظاهر</b><small data-i18n="ph.liveS">وصلت رسالة من مستأجر مهتم</small></div>
+            </div>
+            <nav class="a-nav" id="appNav" aria-hidden="true"></nav>
+          </div>
+        </div>
+      </div>
+      <div class="flt flt-a" id="fltA"><span class="cic"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></span><div><b data-i18n="flt.a">انحفظ بالمفضلة</b><span data-i18n="flt.aS">شقة · دير البلح</span></div></div>
+      <div class="flt flt-b" id="fltB"><span class="match" id="matchRing"><b id="matchV">0%</b></span><div><b data-i18n="flt.b">توافق عالي</b><span data-i18n="flt.bS">مع ميزانيتك ومنطقتك</span></div></div>
+      <div class="roles" id="roles" role="tablist" aria-label="جرّب إيوان" data-i18n-aria="rolesAria">
+        <button class="rt on" role="tab" type="button" aria-selected="true" id="rt0"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span data-i18n="roles.seek">بدي سكن</span><i class="rp"></i></button>
+        <button class="rt" role="tab" type="button" aria-selected="false" id="rt1" tabindex="-1"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 10 12 3l9 7v11H3Z"/><path d="M12 11v6M9 14h6"/></svg><span data-i18n="roles.own">عندي سكن للإيجار</span><i class="rp"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"></div></div>
+
+<!-- ================= problem / solution ================= -->
+<section class="sec brand-sec" id="why">
+  <div class="brand-pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sh rv">
+      <p class="eyebrow"><i></i><span data-i18n="why.eyebrow">ليش إيوان؟</span></p>
+      <h2 data-i18n="why.title">البحث عن سكن ما لازم يكون <span class="hl2">رحلة تعب</span></h2>
+      <p class="lead" data-i18n="why.lead">بدل ما تدوّر بالمجموعات وتسأل كل حدا تعرفه، إيوان بيجمعلك كل الخيارات بمكان واحد.</p>
+    </div>
+    <div class="vs rv">
+      <div class="vs-col before">
+        <h3><span class="vs-ic">✕</span><span data-i18n="why.before">بدون إيوان</span></h3>
+        <ul>
+          <li data-i18n="b1">تدوّر بعشرات مجموعات واتساب وفيسبوك</li>
+          <li data-i18n="b2">إعلانات قديمة ما بتعرف إذا لسا متاحة</li>
+          <li data-i18n="b3">ما في صور ولا سعر واضح ولا موقع دقيق</li>
+          <li data-i18n="b4">ساعات اتصالات ومشاوير على الفاضي</li>
+        </ul>
+      </div>
+      <div class="vs-mid" aria-hidden="true"><span class="logo-mount" data-variant="icon"></span></div>
+      <div class="vs-col after">
+        <h3><span class="vs-ic ok">✓</span><span data-i18n="why.after">مع إيوان</span></h3>
+        <ul>
+          <li data-i18n="a1x">كل الخيارات بمكان واحد، مرتبة ومحدّثة</li>
+          <li data-i18n="a2x">فلاتر بالسعر والمنطقة والنوع والتقييم</li>
+          <li data-i18n="a3x">صور وتفاصيل وموقع على الخريطة</li>
+          <li data-i18n="a4x">تواصل مباشر مع صاحب السكن</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= features ================= -->
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="sh rv">
+      <p class="eyebrow"><i></i><span data-i18n="feat.eyebrow">المميزات</span></p>
+      <h2 data-i18n="feat.title">كل اللي بتحتاجه لتلاقي سكنك</h2>
+      <p class="lead" data-i18n="try.lead">جرّب البحث الذكي بنفسك: اختار احتياجاتك، وشوف كيف إيوان بيلاقيلك السكن المناسب.</p>
+    </div>
+    <div class="try rv" id="try">
+      <div class="try-steps">
+        <p class="try-tip" id="tryTip"><span class="tip-hand" aria-hidden="true">👆</span><span data-i18n="try.tip">اختار وشوف النتيجة تتغير قدامك</span></p>
+        <div class="try-tabs" id="tryTabs" role="tablist"></div>
+        <div id="trySteps"></div>
+        <div class="try-cta">
+          <button type="button" class="btn btn-primary btn-lg shine" id="tryGo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3 9.5 9.5 3 12l6.5 2.5L12 21l2.5-6.5L21 12l-6.5-2.5Z"/></svg><span data-i18n="try.go">اعرض النتائج</span></button>
+          <a href="#contact" class="try-own" id="tryOwn"><span data-i18n="try.own">عندك سكن للإيجار؟ أضفه على إيوان</span><svg class="arr" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="try-device">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="phone phone-try" id="tryPhone">
+          <div class="island" aria-hidden="true"></div>
+          <div class="scr" id="tryScr" aria-live="polite"></div>
+        </div>
+        <p class="try-hint" data-i18n="try.hint">الشاشة بتتحدث مع كل اختيار ✨</p>
+      </div>
+    </div>
+    <ul class="fstrip rv" id="fstrip"></ul>
+  </div>
+</section>
+
+<!-- ================= journey ================= -->
+<section class="sec dark-sec" id="journey">
+  <div class="wrap">
+    <div class="sh rv">
+      <p class="eyebrow"><i></i><span data-i18n="j.eyebrow">كيف يعمل</span></p>
+      <h2 data-i18n="j.title">من أول بحث لحد ما تستلم المفتاح</h2>
+      <p class="lead" data-i18n="j.lead">أربع خطوات بسيطة، وإيوان معك بكل خطوة.</p>
+    </div>
+    <ol class="steps" id="steps">
+      <li class="jtrack" id="jtrack" aria-hidden="true"><i class="jfill"></i><b class="jdot"><span class="logo-mount" data-variant="icon"></span></b></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= types ================= -->
+<section class="sec" id="types">
+  <div class="wrap types">
+    <div class="types-copy">
+      <div class="sh sh-start rv">
+        <p class="eyebrow"><i></i><span data-i18n="types.eyebrow">أنواع السكن</span></p>
+        <h2 data-i18n="types.title">خيارات تناسب كل الظروف</h2>
+        <p class="lead" data-i18n="types.lead">من الشقة للخيمة، كل الخيارات المتاحة بمكان واحد، وبكل المناطق.</p>
+      </div>
+      <div class="tabs rv" role="tablist" id="typeTabs"></div>
+      <div class="tpanel rv" id="typePanel" aria-live="polite"></div>
+      <div class="areas rv">
+        <p data-i18n="areas.t">مناطق التغطية</p>
+        <div class="chips" id="areaChips"></div>
+      </div>
+    </div>
+    <div class="tgrid rv" id="typeGrid"></div>
+  </div>
+</section>
+
+<!-- ================= story ================= -->
+<section class="sec brand-sec" id="story">
+  <div class="brand-pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sh rv">
+      <p class="eyebrow"><i></i><span data-i18n="story.eyebrow">قصة الشعار</span></p>
+      <h2 data-i18n="story.title">لكل سكن عنوان</h2>
+      <p class="lead" data-i18n="story.lead">يتكوّن الجزء الأول من الألف والهمزة، وهما بداية اسم «إيوان». ويجمع الجزء الثاني حروف و، ي، ن مع شكل البيت، مدمجاً البيت بحرف النون.</p>
+    </div>
+    <div class="stages" id="stages">
+      <figure class="sg"><div class="logo-mount" data-variant="stage1" data-draw="view"></div><figcaption><b class="sgn">01</b><span data-i18n="st1">الألف والهمزة</span></figcaption></figure>
+      <span class="sg-arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span>
+      <figure class="sg"><div class="logo-mount" data-variant="stage2" data-draw="view"></div><figcaption><b class="sgn">02</b><span data-i18n="st2">و · ي · ن مع البيت</span></figcaption></figure>
+      <span class="sg-arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span>
+      <figure class="sg sg-final"><div class="logo-mount" data-variant="icon" data-draw="view"></div><figcaption><b class="sgn">03</b><span data-i18n="st3">النسخة النهائية</span></figcaption></figure>
+    </div>
+    <div class="replay-wrap"><button type="button" class="replay" id="replay"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><span data-i18n="story.replay">أعد الحركة</span></button></div>
+  </div>
+</section>
+
+<!-- ================= gallery ================= -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="gh rv">
+      <div class="sh sh-start">
+        <p class="eyebrow"><i></i><span data-i18n="gal.eyebrow">من حملتنا</span></p>
+        <h2 data-i18n="gal.title">إيوان على السوشال ميديا</h2>
+      </div>
+      <div class="gnav">
+        <button class="tbtn" id="gPrev" type="button" aria-label="السابق" data-i18n-aria="prev"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <button class="tbtn" id="gNext" type="button" aria-label="التالي" data-i18n-aria="next"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="gallery" id="galTrack" tabindex="0" aria-label="معرض منشورات إيوان" data-i18n-aria="gal.aria"></div>
+  <div class="wrap"><div class="gbar"><i id="gBar"></i></div></div>
+</section>
+
+<!-- ================= faq ================= -->
+<section class="sec sec-soft" id="faq">
+  <div class="wrap faq-grid">
+    <aside class="faq-side rv">
+      <div class="brand-pattern" aria-hidden="true"></div>
+      <span class="faq-mark logo-mount" data-variant="icon" aria-hidden="true"></span>
+      <p class="eyebrow"><i></i><span data-i18n="faq.eyebrow">الأسئلة الشائعة</span></p>
+      <h2 data-i18n="faq.title">أسئلة بتتكرر</h2>
+      <p class="faq-lead" data-i18n="faq.lead">ما لقيت جوابك؟ راسلنا على واتساب وبنرد عليك.</p>
+      <div class="faq-team">
+        <span class="faq-avs" aria-hidden="true"><i class="ph"><img src="assets/img/team-safi.jpg?v=2" width="400" height="400" alt="" loading="lazy"></i><i class="ph"><img src="assets/img/team-jamasi.jpg?v=2" width="400" height="400" alt="" loading="lazy"></i><i class="lg"><span class="logo-mount" data-variant="icon"></span></i></span>
+        <div><b data-i18n="faq.helpT">فريق إيوان جاهز يساعدك</b><small><i class="live"></i><span data-i18n="faq.helpS">تواصل مباشر على واتساب</span></small></div>
+      </div>
+      <a class="btn faq-btn shine" href="https://wa.me/972568881776" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" class="wa"><use href="#i-wa"/></svg><span data-i18n="faq.helpBtn">اسألنا على واتساب</span></a>
+    </aside>
+    <div class="fqs rv" id="faqs"></div>
+  </div>
+</section>
+
+<!-- ================= contact / whatsapp builder ================= -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="order rv">
+      <div class="brand-pattern" aria-hidden="true"></div>
+      <div class="order-copy">
+        <p class="eyebrow"><i></i><span data-i18n="o.eyebrow">تواصل معنا</span></p>
+        <h2 data-i18n="o.title">احكيلنا شو بتدوّر عليه</h2>
+        <p data-i18n="o.lead">اختار، وبنجهزلك رسالة واتساب جاهزة. ما في داعي تكتب شي.</p>
+        <form class="oform" id="oform" novalidate>
+          <fieldset><legend data-i18n="o.q1">شو بدك؟</legend><div class="opts" id="optIntent"></div></fieldset>
+          <fieldset><legend data-i18n="o.q2">نوع السكن</legend><div class="opts" id="optType"></div></fieldset>
+          <div class="orow">
+            <label><span data-i18n="o.q3">المنطقة</span><select id="oArea"></select></label>
+            <label><span data-i18n="o.q4">الميزانية الشهرية (اختياري)</span><input id="oBudget" inputmode="numeric" placeholder="$300" autocomplete="off"></label>
+          </div>
+          <label><span data-i18n="o.q5">اسمك (اختياري)</span><input id="oName" autocomplete="name"></label>
+        </form>
+      </div>
+      <div class="msg">
+        <div class="msg-card">
+          <div class="msg-hd"><span class="msg-av"><span class="logo-mount" data-variant="icon"></span></span><div><b data-i18n="o.ready">رسالتك جاهزة</b><small data-i18n="o.to">إلى فريق إيوان</small></div></div>
+          <p class="bubble" id="oPreview"></p>
+          <div class="msg-send">
+            <a class="btn btn-wa btn-lg shine" id="oSend1" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" class="wa"><use href="#i-wa"/></svg><span data-i18n="o.send">أرسل على واتساب</span></a>
+            <div class="msg-alt">
+              <a id="oSend2" class="malt" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><span data-i18n="o.send2">أو أرسل للرقم الثاني</span></a>
+              <button type="button" id="oCopy" class="malt"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="oCopyT" data-i18n="o.copy">انسخ الرسالة</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="people">
+          <a href="https://wa.me/972568881776" target="_blank" rel="noopener"><img class="pp" src="assets/img/team-safi.jpg?v=2" width="400" height="400" alt="" loading="lazy"><b data-i18n="c1.n">محمد عادل صافي</b><span dir="ltr">+972 56-888-1776</span></a>
+          <a href="https://wa.me/972592518564" target="_blank" rel="noopener"><img class="pp" src="assets/img/team-jamasi.jpg?v=2" width="400" height="400" alt="" loading="lazy"><b data-i18n="c2.n">محمد علاء الدين الجماصي</b><span dir="ltr">+972 59-251-8564</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr-mark logo-mount" data-variant="icon" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="ftr-in">
+      <div class="ftr-brand">
+        <span class="logo-mount ftr-logo" data-variant="horizontal"></span>
+        <p data-i18n="foot.tag">منصة رقمية تجمع خيارات السكن والإيجار في قطاع غزة.</p>
+        <div class="ftr-stores">
+          <span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>App Store</span>
+          <span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6 3l13 9-13 9V3Z"/></svg>Google Play</span>
+          <em data-i18n="foot.soon">قريباً</em>
+        </div>
+      </div>
+      <nav class="ftr-col" aria-label="روابط" data-i18n-aria="footNav">
+        <h4 data-i18n="foot.links">روابط سريعة</h4>
+        <a href="#why" data-i18n="nav.why">ليش إيوان</a><a href="#features" data-i18n="nav.features">المميزات</a><a href="#journey" data-i18n="nav.journey">كيف يعمل</a><a href="#types" data-i18n="nav.types">أنواع السكن</a><a href="#faq" data-i18n="nav.faq">الأسئلة</a>
+      </nav>
+      <div class="ftr-col">
+        <h4 data-i18n="foot.contact">تواصل معنا</h4>
+        <a class="ftr-wa" href="https://wa.me/972568881776" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" class="wa"><use href="#i-wa"/></svg><span dir="ltr">+972 56-888-1776</span></a>
+        <a class="ftr-wa" href="https://wa.me/972592518564" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" class="wa"><use href="#i-wa"/></svg><span dir="ltr">+972 59-251-8564</span></a>
+        <span class="ftr-area" data-i18n="foot.area">قطاع غزة، فلسطين</span>
+      </div>
+    </div>
+    <div class="ftr-bot">
+      <p class="copy" data-i18n="foot">© 2026 إيوان. لكل سكن عنوان.</p>
+      <a href="#top" class="ftr-top" data-i18n="foot.top">العودة للأعلى ↑</a>
+    </div>
+  </div>
+</footer>
+
+<a class="fwa" href="https://wa.me/972568881776" target="_blank" rel="noopener" aria-label="واتساب" data-i18n-aria="waAria"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<button class="totop" id="totop" type="button" aria-label="ارجع لأعلى الصفحة" data-i18n-aria="topAria"><svg class="ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/></svg><svg class="up-ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol></svg>
+
+<template id="logo-tpl">
+<svg xmlns="http://www.w3.org/2000/svg" class="ewan-logo" role="img" aria-label="إيوان ewan">
+  <g class="icon">
+    <g class="fills">
+      <path class="p-dome" d="M299.93,186.53c-16.58,12.93-34.32,17.64-50.62,31.05-16.77,13.8-28.06,32.99-29.5,54.86-1.19,18.08,3.19,32.39-7.66,32.32l-10.06-.07c-3.04-.02-6.34-2.81-6.33-6.13l.11-24.41c.07-15.01,4.88-29.02,11.97-42.11,24.11-44.54,67.42-51.36,81.09-67.77l5.37-6.45c2.61-3.13,8.31-3.96,11.24-.4,6.13,7.46,12.89,13.55,21.58,18.07,9.36,4.86,18.21,9.57,27.06,15.29,26.2,16.93,42.88,44.52,44.38,75.86v139.27c-7.4-3.1-14.82-5.7-23.18-7.54l-.39-128.55c-.06-20.05-9.23-37.78-23.31-51.24-16.28-15.55-34.45-19.55-51.76-32.05Z"/>
+      <path class="p-arch" d="M301.43,241.99c-22.96,2.2-40.97,20.79-41.04,44.12l-.15,48.12c.03,8.23.06,16.45.09,24.68l-.22,36.25c-.89,12.22-8.46,22.1-20.38,24.86-8.27,1.92-16.7,1.98-24.88-.41-10.7-3.12-18.5-12.19-18.63-23.65l-.35-30.56c-.03-2.66,2.03-4.55,4.49-4.57l14.86-.09c1.69,0,4.25,1.88,4.27,3.83l.41,28.55c.06,3.91,5.4,5.48,8.19,5.48,3.05,0,8.56-1.75,8.57-6.27l.08-107.1c.02-18.91,8.42-35.67,22.11-48.15,8.53-7.76,18.1-12.95,28.89-17.36,3.5-1.43,8.86-4.68,12.76-3.83,30.28,6.56,57.34,33.57,57.44,65.2l.19,60.68-23.26-20.79-.58-39.82c-1.65-18.89-14.83-34.16-32.86-39.17Z"/>
+      <path class="p-roof" d="M307.23,305.5c-3.54-3.15-6.4-3.07-10.01-.27l-37.11,28.79v24.72c.08-.06.16-.11.25-.17,14.2-10.47,28.41-20.94,42.61-31.4,14.03,9.91,28.54,21.32,43.1,34.47,4.1,3.71,8.06,7.41,11.87,11.11l.19-21.98-50.9-45.27Z"/>
+      <rect class="p-win" x="309.09" y="360.95" width="22.52" height="21.96" rx="2.78"/>
+      <rect class="p-win" x="279.9" y="360.95" width="22.52" height="21.96" rx="2.78"/>
+      <rect class="p-dot" x="195.76" y="325.85" width="22.52" height="21.96" rx="2.78"/>
+      <path class="p-wave" d="M398.57,416.95c-40.36-7.57-72.47-1.44-110.5,9.96-14.56,3.85-28.95,7.25-44.66,5.41,11.69-2.65,22.32-6.38,33.43-11.28,22.87-10.1,46.73-16.04,71.8-15.22,17.47.57,34.48,2.97,49.92,11.14Z"/>
+    </g>
+    <g class="strokes">
+      <path class="s-dome" pathLength="1" d="M299.93,186.53c-16.58,12.93-34.32,17.64-50.62,31.05-16.77,13.8-28.06,32.99-29.5,54.86-1.19,18.08,3.19,32.39-7.66,32.32l-10.06-.07c-3.04-.02-6.34-2.81-6.33-6.13l.11-24.41c.07-15.01,4.88-29.02,11.97-42.11,24.11-44.54,67.42-51.36,81.09-67.77l5.37-6.45c2.61-3.13,8.31-3.96,11.24-.4,6.13,7.46,12.89,13.55,21.58,18.07,9.36,4.86,18.21,9.57,27.06,15.29,26.2,16.93,42.88,44.52,44.38,75.86v139.27c-7.4-3.1-14.82-5.7-23.18-7.54l-.39-128.55c-.06-20.05-9.23-37.78-23.31-51.24-16.28-15.55-34.45-19.55-51.76-32.05Z"/>
+      <path class="s-arch" pathLength="1" d="M301.43,241.99c-22.96,2.2-40.97,20.79-41.04,44.12l-.15,48.12c.03,8.23.06,16.45.09,24.68l-.22,36.25c-.89,12.22-8.46,22.1-20.38,24.86-8.27,1.92-16.7,1.98-24.88-.41-10.7-3.12-18.5-12.19-18.63-23.65l-.35-30.56c-.03-2.66,2.03-4.55,4.49-4.57l14.86-.09c1.69,0,4.25,1.88,4.27,3.83l.41,28.55c.06,3.91,5.4,5.48,8.19,5.48,3.05,0,8.56-1.75,8.57-6.27l.08-107.1c.02-18.91,8.42-35.67,22.11-48.15,8.53-7.76,18.1-12.95,28.89-17.36,3.5-1.43,8.86-4.68,12.76-3.83,30.28,6.56,57.34,33.57,57.44,65.2l.19,60.68-23.26-20.79-.58-39.82c-1.65-18.89-14.83-34.16-32.86-39.17Z"/>
+      <path class="s-roof" pathLength="1" d="M358.13,350.77l-.19,21.98c-3.81-3.7-7.77-7.4-11.87-11.11-14.56-13.15-29.07-24.56-43.1-34.47-14.27,10.51-28.54,21.03-42.81,31.55-.02-8.23-.03-16.47-.05-24.7l37.11-28.79c3.61-2.8,6.47-2.88,10.01.27l50.9,45.27Z"/>
+      <rect class="s-dot" pathLength="1" x="195.76" y="325.85" width="22.52" height="21.96" rx="2.78"/>
+    </g>
+  </g>
+  <g class="wm">
+    <g class="wm-ar">
+      <path d="M187.56,540.54c-4.88,0-9.12-.85-12.73-2.55-3.61-1.7-6.6-4.05-8.97-7.07-2.37-3.01-4.14-6.52-5.31-10.51-1.17-3.99-1.76-8.31-1.76-12.95,0-1.63.08-3.25.25-4.88.17-1.62.39-3.25.68-4.88l13.41,2.51c-.19,1.2-.32,2.39-.39,3.59-.07,1.2-.11,2.42-.11,3.66,0,3.68.49,6.79,1.47,9.33.98,2.54,2.57,4.44,4.77,5.7,2.2,1.27,5.09,1.9,8.68,1.9s6.6-.63,9.04-1.9c2.44-1.27,4.28-3.18,5.52-5.74,1.24-2.56,1.87-5.75,1.87-9.58v-25.97h13.85v25.97c0,4.73-.66,9.12-1.97,13.16-1.32,4.04-3.26,7.57-5.85,10.58-2.58,3.01-5.75,5.37-9.51,7.07-3.75,1.7-8.07,2.55-12.95,2.55ZM188.35,480.78c-2.2,0-3.99-.68-5.38-2.04-1.39-1.36-2.08-3.14-2.08-5.34s.69-3.99,2.08-5.38c1.39-1.39,3.18-2.08,5.38-2.08s3.99.69,5.38,2.08c1.39,1.39,2.08,3.18,2.08,5.38s-.69,3.98-2.08,5.34c-1.39,1.36-3.18,2.04-5.38,2.04Z"/>
+      <path d="M226.44,519.73v-64.63h13.85v64.63h-13.85Z"/>
+      <path d="M270.05,519.73c-4.45,0-8.31-.9-11.59-2.69-3.28-1.79-5.81-4.2-7.6-7.21-1.79-3.01-2.69-6.31-2.69-9.9,0-2.92.56-5.59,1.69-8.03,1.12-2.44,2.69-4.57,4.7-6.38,2.01-1.82,4.34-3.23,6.99-4.23,2.65-1,5.49-1.51,8.5-1.51s5.86.43,8.68,1.29c2.82.86,5.33,1.77,7.53,2.73l-5.52,14.28c-4.07-2.53-7.63-3.8-10.69-3.8-1.67,0-3.11.3-4.3.9-1.2.6-2.12,1.34-2.76,2.22s-.97,1.76-.97,2.62c0,.77.29,1.55.86,2.37.57.81,1.46,1.5,2.65,2.04,1.19.55,2.7.82,4.52.82h12.2v14.49h-12.2ZM251.48,541.04v-16.14h11.84c3.54,0,5.94-.46,7.21-1.36,1.27-.91,1.9-2.13,1.9-3.66v-36.08h13.85v36.08c0,4.3-.94,8.05-2.83,11.23-1.89,3.18-4.56,5.63-8,7.35s-7.49,2.58-12.12,2.58h-11.84ZM283.47,519.73v-16.14h11.05v16.14h-11.05ZM294.52,519.73v-16.14c.38,0,.72.73,1,2.19.29,1.46.43,3.38.43,5.78s-.14,4.47-.43,5.95-.62,2.22-1,2.22Z"/>
+      <path d="M294.52,519.73c-.38,0-.72-.74-1-2.22s-.43-3.47-.43-5.95.14-4.32.43-5.78c.29-1.46.62-2.19,1-2.19v16.14ZM294.52,519.73v-16.14h18.08v16.14h-18.08ZM312.6,519.73v-16.14c.38,0,.72.73,1,2.19.29,1.46.43,3.38.43,5.78s-.14,4.47-.43,5.95-.62,2.22-1,2.22Z"/>
+      <path d="M312.59,519.73c-.38,0-.72-.74-1-2.22-.29-1.48-.43-3.47-.43-5.95s.14-4.32.43-5.78c.29-1.46.62-2.19,1-2.19v16.14ZM312.59,519.73v-16.14h18.08v16.14h-18.08ZM330.67,519.73v-16.14c.38,0,.72.73,1,2.19.29,1.46.43,3.38.43,5.78s-.14,4.47-.43,5.95-.62,2.22-1,2.22Z"/>
+      <path d="M330.67,519.73c-.38,0-.72-.74-1-2.22-.29-1.48-.43-3.47-.43-5.95s.14-4.32.43-5.78c.29-1.46.62-2.19,1-2.19v16.14ZM330.67,519.73v-16.14h18.08v16.14h-18.08ZM348.75,519.73v-16.14c.38,0,.72.73,1,2.19.29,1.46.43,3.38.43,5.78s-.14,4.47-.43,5.95-.62,2.22-1,2.22Z"/>
+      <path d="M348.75,519.73c-.38,0-.72-.74-1-2.22-.29-1.48-.43-3.47-.43-5.95s.14-4.32.43-5.78c.29-1.46.62-2.19,1-2.19v16.14ZM348.75,519.73v-16.14h18.08v16.14h-18.08ZM366.83,519.73v-16.14c.38,0,.72.73,1,2.19.29,1.46.43,3.38.43,5.78s-.14,4.47-.43,5.95-.62,2.22-1,2.22Z"/>
+      <path d="M366.83,519.73c-.38,0-.72-.74-1-2.22-.29-1.48-.43-3.47-.43-5.95s.14-4.32.43-5.78c.29-1.46.62-2.19,1-2.19v16.14ZM366.83,519.73v-16.14h18.08v16.14h-18.08ZM384.91,519.73v-16.14c.38,0,.72.73,1,2.19.29,1.46.43,3.38.43,5.78s-.14,4.47-.43,5.95-.62,2.22-1,2.22Z"/>
+      <path d="M384.91,519.73c-.38,0-.72-.74-1-2.22-.29-1.48-.43-3.47-.43-5.95s.14-4.32.43-5.78c.29-1.46.62-2.19,1-2.19v16.14ZM396.31,481.21h13.84v38.52h-25.25v-16.14h11.41v-22.38ZM392.01,536.95c-1.67,0-3.05-.53-4.12-1.58-1.08-1.05-1.61-2.42-1.61-4.09s.54-3.06,1.61-4.16c1.08-1.1,2.45-1.65,4.12-1.65s3.06.55,4.16,1.65,1.65,2.49,1.65,4.16-.55,3.04-1.65,4.09c-1.1,1.05-2.49,1.58-4.16,1.58ZM405.06,536.95c-1.67,0-3.05-.53-4.12-1.58-1.08-1.05-1.61-2.42-1.61-4.09s.54-3.06,1.61-4.16c1.08-1.1,2.45-1.65,4.12-1.65s3.06.55,4.16,1.65,1.65,2.49,1.65,4.16-.55,3.04-1.65,4.09c-1.1,1.05-2.49,1.58-4.16,1.58Z"/>
+      <path d="M414.96,546.49v-7.6h22.96v7.6h-22.96ZM429.96,544.34c-3.87,0-7.02-.75-9.43-2.26-2.42-1.51-3.62-3.67-3.62-6.49,0-2.01.57-3.75,1.72-5.24,1.15-1.48,2.67-2.62,4.55-3.41,1.89-.79,3.91-1.18,6.06-1.18,1.34,0,2.64.14,3.91.43,1.27.29,2.45.74,3.55,1.36l-2.8,6.17c-.62-.1-1.29-.19-2.01-.29-.72-.1-1.39-.14-2.01-.14-1.96,0-3.53.29-4.7.86-1.17.57-1.76,1.22-1.76,1.94,0,.67.58,1.3,1.76,1.9,1.17.6,2.76.9,4.77.9v5.45ZM419.48,519.73v-64.63h13.85v64.63h-13.85Z"/>
+    </g>
+    <text class="wm-en" x="152.17" y="616.6">ewan</text>
+  </g>
+</svg>
+</template>
+
+<script src="app.js?v=29" defer></script>
+</body>
+</html>
